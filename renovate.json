@@ -73,6 +73,7 @@
       "fileFormat": "json",
       "matchStrings": ["$exists(latest.version) ? latest.version : ''"],
       "packageNameTemplate": "https://dl.gitea.com/gitea-cli/version.json",
+      "datasourceTemplate": "json",
       "currentValueTemplate": "{{pkgver}}"
     },
     {
