@@ -1,13 +1,13 @@
 pkgbase = pkgdepot
 	pkgdesc = Arch Linux package repository server
-	pkgver = 0.3.0
+	pkgver = 0.3.2
 	pkgrel = 2
 	url = https://github.com/trly/pkgdepot
 	arch = x86_64
 	license = MIT
 	options = !debug
 	options = !strip
-	source = pkgdepot-0.3.0-linux-amd64.tar.gz::https://github.com/trly/pkgdepot/releases/download/v0.3.0/pkgdepot_0.3.0_linux_amd64.tar.gz
-	sha256sums = 8bb75b38f9369323990d868d065b6d118c56db3dd13c4f1757b854dc91da33e5
+	source = pkgdepot-0.3.2-linux-amd64.tar.gz::https://github.com/trly/pkgdepot/releases/download/v0.3.2/pkgdepot_0.3.2_linux_amd64.tar.gz
+	sha256sums = 74e46371a13b0a069b85c10e53aa311d08c6ea1c531a1c8410b9126d51774752
 
 pkgname = pkgdepot
