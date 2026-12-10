@@ -1,16 +1,16 @@
 pkgbase = src-cli
 	pkgdesc = Sourcegraph command-line interface
-	pkgver = 8.2.0
+	pkgver = 8.3.0
 	pkgrel = 3
 	url = https://github.com/sourcegraph/src-cli
 	arch = x86_64
 	license = Apache-2.0
-	noextract = src-cli-8.2.0-linux-amd64
+	noextract = src-cli-8.3.0-linux-amd64
 	options = !debug
 	options = !strip
-	source = LICENSE-8.2.0::https://github.com/sourcegraph/src-cli/raw/8.2.0/LICENSE
+	source = LICENSE-8.3.0::https://github.com/sourcegraph/src-cli/raw/8.3.0/LICENSE
 	sha256sums = c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
-	source_x86_64 = src-cli-8.2.0-linux-amd64::https://github.com/sourcegraph/src-cli/releases/download/8.2.0/src_linux_amd64
-	sha256sums_x86_64 = 03f5484c20074b204abe22cba24777b5bbef55281f356f456005c04a8475ceb2
+	source_x86_64 = src-cli-8.3.0-linux-amd64::https://github.com/sourcegraph/src-cli/releases/download/8.3.0/src_linux_amd64
+	sha256sums_x86_64 = 8f65172e290051e607207fe74b221475a41847702b6b48e32c164a73a4937f03
 
 pkgname = src-cli

@@ -1,6 +1,6 @@
 # Maintainer: Travis Lyons <pkgbuild at trly dot dev>
 pkgname=src-cli
-pkgver=8.2.0 # renovate: datasource=github-tags depName=sourcegraph/src-cli
+pkgver=8.3.0 # renovate: datasource=github-tags depName=sourcegraph/src-cli
 pkgrel=3
 pkgdesc="Sourcegraph command-line interface"
 arch=('x86_64')
@@ -12,7 +12,7 @@ source=("LICENSE-${pkgver}::${url}/raw/${pkgver}/LICENSE")
 source_x86_64=("${pkgname}-${pkgver}-linux-amd64::${url}/releases/download/${pkgver}/src_linux_amd64")
 noextract=("${pkgname}-${pkgver}-linux-amd64")
 sha256sums=('c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4')
-sha256sums_x86_64=('03f5484c20074b204abe22cba24777b5bbef55281f356f456005c04a8475ceb2')
+sha256sums_x86_64=('8f65172e290051e607207fe74b221475a41847702b6b48e32c164a73a4937f03')
 
 package() {
   install -Dm755 "${srcdir}/${pkgname}-${pkgver}-linux-amd64" "${pkgdir}/usr/bin/src"
