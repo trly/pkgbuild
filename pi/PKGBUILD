@@ -12,7 +12,7 @@ options=('!debug' '!strip')
 
 source=("${pkgname}-${pkgver}-linux-x64.tar.gz::${url}/releases/download/v${pkgver}/pi-linux-x64.tar.gz"
         "LICENSE-${pkgver}::${url}/raw/v${pkgver}/LICENSE")
-sha256sums=('acb943e33e71fe6f4db786f869724d3f43fa20dccac5d6b6b7e0d7461831a2f0'
+sha256sums=('14ec898a01f6d0b7ab5a7ce4f91727a34f643ad4061bf1da33bdf3b9a0b242a0'
             '4780a6e9d4b2213784027092b8f305d49059728495fab1ddb93f3c6fb8b283c7')
 
 package() {
