@@ -1,6 +1,6 @@
 # Maintainer: Travis Lyons <pkgbuild at trly dot dev>
 pkgname=pi
-pkgver=1.9.1 # renovate: datasource=github-tags depName=earendil-works/pi
+pkgver=1.10.0 # renovate: datasource=github-tags depName=earendil-works/pi
 pkgrel=2
 pkgdesc="Minimal terminal coding harness"
 arch=('x86_64')
@@ -12,7 +12,7 @@ options=('!debug' '!strip')
 
 source=("${pkgname}-${pkgver}-linux-x64.tar.gz::${url}/releases/download/v${pkgver}/pi-linux-x64.tar.gz"
         "LICENSE-${pkgver}::${url}/raw/v${pkgver}/LICENSE")
-sha256sums=('14ec898a01f6d0b7ab5a7ce4f91727a34f643ad4061bf1da33bdf3b9a0b242a0'
+sha256sums=('9d3ab63c88f9974b74526b206592f50b2ef6e5858a5016d174a0234b28a6bd82'
             '4780a6e9d4b2213784027092b8f305d49059728495fab1ddb93f3c6fb8b283c7')
 
 package() {
