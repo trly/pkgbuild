@@ -68,15 +68,6 @@
   ],
   "customManagers": [
     {
-      "customType": "jsonata",
-      "managerFilePatterns": ["/gitea-cli/PKGBUILD$/"],
-      "fileFormat": "json",
-      "matchStrings": ["$exists(latest.version) ? latest.version : ''"],
-      "packageNameTemplate": "https://dl.gitea.com/gitea-cli/version.json",
-      "datasourceTemplate": "json",
-      "currentValueTemplate": "{{pkgver}}"
-    },
-    {
       "customType": "regex",
       "managerFilePatterns": [
         "/(^|/)PKGBUILD$/"
@@ -86,5 +77,14 @@
       ],
       "extractVersionTemplate": "^v?(?<version>.*)$"
     }
-  ]
+  ],
+  "customDatasources": {
+    "gitea-cli": {
+      "defaultRegistryUrlTemplate": "https://dl.gitea.com/gitea-cli/version.json",
+      "format": "json",
+      "transformTemplates": [
+        "{\"releases\":[{\"version\":latest.version}]}"
+      ]
+    }
+  }
 }

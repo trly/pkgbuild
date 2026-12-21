@@ -1,6 +1,6 @@
 # Maintainer: Travis Lyons <pkgbuild at trly dot dev>
 pkgname=gitea-cli
-pkgver=1.0.0 # renovate: datasource=json depName=https://dl.gitea.com/gitea-cli/version.json
+pkgver=1.0.0 # renovate: datasource=custom.gitea-cli depName=gitea-cli
 pkgrel=1
 pkgdesc="Command-line client for Gitea"
 arch=('x86_64')
