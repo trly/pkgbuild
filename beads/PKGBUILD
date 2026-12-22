@@ -2,7 +2,7 @@
 # Contributor: Yakov Till <yakov.till@gmail.com>
 # Adapted from https://aur.archlinux.org/cgit/aur.git/tree/PKGBUILD?h=beads-bin
 pkgname=beads
-pkgver=1.4.0 # renovate: datasource=github-tags depName=gastownhall/beads
+pkgver=1.4.2 # renovate: datasource=github-tags depName=gastownhall/beads
 pkgrel=2
 pkgdesc="Graph-based memory and issue tracker for coding agents"
 arch=('x86_64')
@@ -15,7 +15,7 @@ conflicts=('beads-bin')
 
 options=('!debug' '!strip')
 source_x86_64=("${pkgname}-${pkgver}-linux-amd64.tar.gz::${url}/releases/download/v${pkgver}/beads_${pkgver}_linux_amd64.tar.gz")
-sha256sums_x86_64=('aa15ed0645ad56ccccfb152d636c88877a3b8715c5c0c4a517da72dab0b81c5d')
+sha256sums_x86_64=('14b7d8edd3c45a1799f45bdfdfcf1a57dd85a83ec05432d9bcc8f4eb434d676b')
 
 package() {
   install -Dm755 "${srcdir}/bd" "${pkgdir}/usr/bin/bd"
