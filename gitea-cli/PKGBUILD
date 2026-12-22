@@ -9,7 +9,7 @@ license=('MIT')
 
 options=('!debug' '!strip')
 source=("https://dl.gitea.com/gitea-cli/${pkgver}/gitea-cli-${pkgver}-linux-amd64")
-sha256sums=('7ffabe415d05dfcd18b497d57b49c824764bab9bef094acf890c9645936c33c1')
+sha256sums=('b0d151bd85c26b95b779acc18d898fd62558ddc30dcdc7053222c29a29f9c884')
 
 package() {
   install -Dm755 "${srcdir}/gitea-cli-${pkgver}-linux-amd64" "${pkgdir}/usr/bin/gt"
