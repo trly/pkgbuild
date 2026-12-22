@@ -159,12 +159,22 @@ jobs:
             fi
           done < <(git diff --cached --name-only)
 
-      # GITHUB_TOKEN commits do not trigger another workflow run, so the
-      # narrowly scoped PAT is used only in this isolated push job.
+      # GITHUB_TOKEN commits do not trigger another workflow run, so a
+      # short-lived GitHub App installation token (contents: write, this
+      # repository only) is minted for this isolated push job.
+      - name: Create metadata update app token
+        id: app_token
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
+        with:
+          app-id: ${{ vars.METADATA_UPDATE_APP_ID }}
+          private-key: ${{ secrets.METADATA_UPDATE_APP_SECRET }}
+          repositories: ${{ github.event.repository.name }}
+          permission-contents: write
+
       - name: Commit and push updated metadata
         env:
           GITHUB_TOKEN: ${{ github.token }}
-          METADATA_PUSH_TOKEN: ${{ secrets.METADATA_PUSH_TOKEN }}
+          METADATA_PUSH_TOKEN: ${{ steps.app_token.outputs.token }}
           GITHUB_HEAD_REF: ${{ github.head_ref }}
           EXPECTED_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
         shell: bash
