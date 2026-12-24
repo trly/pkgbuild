@@ -1,6 +1,6 @@
 # Maintainer: Travis Lyons <pkgbuild at trly dot dev>
 pkgname=jj-stack
-pkgver=0.1.8 # renovate: datasource=github-tags depName=bos/jj-stack
+pkgver=0.1.9 # renovate: datasource=github-tags depName=bos/jj-stack
 pkgrel=1
 pkgdesc="Manage stacked GitHub pull requests with Jujutsu"
 arch=('any')
