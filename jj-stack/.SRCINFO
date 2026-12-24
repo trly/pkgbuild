@@ -1,6 +1,6 @@
 pkgbase = jj-stack
 	pkgdesc = Manage stacked GitHub pull requests with Jujutsu
-	pkgver = 0.1.8
+	pkgver = 0.1.9
 	pkgrel = 1
 	url = https://github.com/bos/jj-stack
 	arch = any
@@ -15,7 +15,7 @@ pkgbase = jj-stack
 	depends = python-pydantic
 	depends = python-rich
 	optdepends = github-cli: authenticate with GitHub CLI
-	source = https://github.com/bos/jj-stack/releases/download/v0.1.8/jj_stack-0.1.8.tar.gz
-	sha256sums = 291ab154d75ee76d7f1a0680c6bbd26f6b6b5875b38909bfe7588b4a0451843e
+	source = https://github.com/bos/jj-stack/releases/download/v0.1.9/jj_stack-0.1.9.tar.gz
+	sha256sums = 7b004577e56882985444536d588208f85244a5b1d76c63572219fdb75348e2d4
 
 pkgname = jj-stack
